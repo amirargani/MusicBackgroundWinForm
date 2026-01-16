@@ -1,9 +1,9 @@
 ﻿# Dictionary 2015
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge&logo=apache)](LICENSE.txt)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg?style=for-the-badge&logo=windows)]()
-[![Language](https://img.shields.io/badge/Language-C%23-239120.svg?style=for-the-badge&logo=csharp)]()
-[![.NET Framework](https://img.shields.io/badge/.NET_Framework-4.5.1-512BD4.svg?style=for-the-badge&logo=dotnet)]()
+[![License](https://img.shields.io/badge/License-Apache_2.0-D22128?style=for-the-badge&logo=apache)](LICENSE.txt)
+[![Language](https://img.shields.io/badge/Language-C%23-239120.svg?style=for-the-badge&logo=csharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/windows)
+[![Framework](https://img.shields.io/badge/.NET_Framework-4.5.1-512BD4.svg?style=for-the-badge&logo=.net&logoColor=white)](https://versionsof.net/framework/)
 
 ![Dictionary_2015](https://github.com/amirargani/Dictionary_2015/blob/main/Dictionary_2015.png)
 
